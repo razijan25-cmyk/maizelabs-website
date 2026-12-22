@@ -32,6 +32,8 @@ Copy this exact structure for every new page in `public/`:
   <title>PAGE TITLE — Maize Labs</title>
   <meta name="description" content="Concise 140-155 character SEO summary." />
   <link rel="canonical" href="https://maizelabs.com/PAGE-SLUG" />
+  <link rel="icon" type="image/png" href="/assets/myFinPlayicon.png" />
+  <link rel="apple-touch-icon" href="/assets/myFinPlayicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -42,7 +44,7 @@ Copy this exact structure for every new page in `public/`:
   <header class="site-header">
     <div class="site-header-inner">
       <a href="/" class="brand-link">
-        <span class="brand-mark">M</span>
+        <img src="/assets/myFinPlayicon.png" alt="myFin logo" class="brand-logo" />
         <span class="brand-name">myFin</span>
       </a>
       <nav class="site-nav">
