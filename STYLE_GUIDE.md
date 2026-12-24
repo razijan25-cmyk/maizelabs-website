@@ -12,13 +12,12 @@ All pages on **maizelabs.com** (hosted on Firebase Hosting via `public/`) MUST f
 
 ## 2. Visual Tokens (Defined in `public/styles.css`)
 - **Font:** `Inter` (`--font-sans`)
-- **Page Background:** `#f8fafc` (`--bg-page`, Slate-50)
-- **Card Surface:** `#ffffff` (`--bg-surface`)
-- **Primary Headings:** `#0f172a` (`--text-primary`, Slate-900)
-- **Body Text:** `#475569` (`--text-body`, Slate-600)
-- **Muted Metadata / Footer:** `#64748b` (`--text-muted`, Slate-500)
-- **Brand Accent:** `#4f46e5` (`--accent`, Indigo-600) with `#eef2ff` (`--accent-soft`) badges/callouts
-- **Primary Button / Dark CTA:** `#0f172a` (`--bg-dark`) with white text
+- **Primary Headings / Ink:** `#0A2540` (`--ink-primary`)
+- **Body Text:** `#425466` (`--ink-body`)
+- **Muted Text:** `#697386` (`--ink-muted`)
+- **Brand Accent:** `#5459E8` (`--accent`) with `#F3F4FE` (`--accent-soft`)
+- **Surfaces:** `#FFFFFF` (`--surface-primary`) and `#F6F8FB` (`--surface-muted`)
+- **Borders:** `#E6EBF1` (`--border-color`)
 
 ## 3. Reusable HTML Page Template (Guides, FAQs, Legal)
 Copy this exact structure for every new page in `public/`:
@@ -37,22 +36,30 @@ Copy this exact structure for every new page in `public/`:
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
 </head>
 <body>
 
+  <!-- Header -->
   <header class="site-header">
     <div class="site-header-inner">
-      <a href="/" class="brand-link">
-        <img src="/assets/myFinPlayicon.png" alt="myFin logo" class="brand-logo" />
+      <a href="/" class="brand-link" id="header-brand">
+        <img src="/assets/myFinPlayicon.png" alt="myFin logo" class="brand-logo" width="34" height="34" />
         <span class="brand-name">myFin</span>
       </a>
-      <nav class="site-nav">
-        <a href="/myfin-faq" class="nav-link">Guides &amp; FAQ</a>
-        <a href="https://play.google.com/store/apps/details?id=com.maizelabs.myfin" target="_blank" rel="noopener" class="btn-primary">
-          Download Free
-        </a>
+
+      <nav class="site-nav-links" aria-label="Primary navigation">
+        <a href="/#features" class="nav-link" id="nav-features">Features</a>
+        <a href="/myfin-faq" class="nav-link" id="nav-faq">FAQ</a>
+        <a href="/monthly-home-budget-guide" class="nav-link" id="nav-budget-guide">Budget Guide</a>
+        <a href="/privacy" class="nav-link" id="nav-privacy">Privacy</a>
       </nav>
+
+      <div class="site-header-cta">
+        <a href="https://play.google.com/store/apps/details?id=com.maizelabs.myfin" target="_blank" rel="noopener" class="btn-primary" id="header-cta">
+          Get the app
+        </a>
+      </div>
     </div>
   </header>
 
@@ -87,13 +94,16 @@ Copy this exact structure for every new page in `public/`:
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <div>&copy; 2026 Maize Labs. All rights reserved.</div>
+      <div>&copy; 2026 Maize Labs</div>
       <div class="footer-links">
-        <a href="/">Home</a>
         <a href="/privacy">Privacy Policy</a>
-        <a href="/myfin-faq">Guides &amp; FAQ</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/myfin-faq">FAQ</a>
+        <a href="/monthly-home-budget-guide">Budget Guide</a>
+        <span class="footer-contact">Contact: <a href="mailto:wazirlabs.dev@gmail.com">wazirlabs.dev@gmail.com</a></span>
       </div>
     </div>
   </footer>

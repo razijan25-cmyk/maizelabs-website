@@ -8,7 +8,7 @@
 
 | URL | Source File | Page Role | Priority | Change Freq | Last Modified |
 | --- | --- | --- | --- | --- | --- |
-| `https://maizelabs.com/` | `public/index.html` | Homepage (myFin landing page) | 1.0 | weekly | 2026-12-23 |
+| `https://maizelabs.com/` | `public/index.html` | Homepage (myFin landing page) | 1.0 | weekly | 2026-12-24 |
 | `https://maizelabs.com/myfin-faq` | `public/myfin-faq.html` | FAQ hub / knowledge base (18 FAQs) | 0.9 | weekly | 2026-12-23 |
 | `https://maizelabs.com/monthly-home-budget-guide` | `public/monthly-home-budget-guide.html` | Standalone SEO guide | 0.8 | monthly | 2026-12-23 |
 | `https://maizelabs.com/privacy` | `public/privacy.html` | Legal page (Privacy Policy) | 0.3 | yearly | 2026-12-23 |
