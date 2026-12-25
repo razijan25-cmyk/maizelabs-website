@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Construction Budget Tracker Guide: Track Materials &amp; Labor Offline — Maize Labs</title>
+  <meta name="description" content="Practical guide to building a construction budget offline. Track materials, labor, and site costs with Qty x Rate entries and export clean PDF or CSV reports." />
+  <link rel="canonical" href="https://maizelabs.com/construction-budget-tracker-guide" />
+  <meta property="og:title" content="Construction Budget Tracker Guide: Track Materials &amp; Labor Offline" />
+  <meta property="og:description" content="Track home builds, renovations, and site projects with Qty x Rate entries, phase totals, and offline PDF or CSV reports." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://maizelabs.com/construction-budget-tracker-guide" />
+  <meta property="og:site_name" content="Maize Labs" />
+  <meta property="og:image" content="https://maizelabs.com/assets/feature.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Construction Budget Tracker Guide: Track Materials &amp; Labor Offline" />
+  <meta name="twitter:description" content="Track home builds, renovations, and site projects with Qty x Rate entries, phase totals, and offline PDF or CSV reports." />
+  <meta name="twitter:image" content="https://maizelabs.com/assets/feature.jpeg" />
+  <link rel="icon" type="image/png" href="/assets/myFinPlayicon.png" />
+  <link rel="apple-touch-icon" href="/assets/myFinPlayicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=5" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Construction Budget Tracker Guide: Track Materials & Labor Offline",
+    "description": "Practical guide to building a construction budget offline. Track materials, labor, and site costs with Qty x Rate entries and export clean PDF or CSV reports.",
+    "author": {
+      "@type": "Organization",
+      "name": "Maize Labs",
+      "url": "https://maizelabs.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Maize Labs",
+      "url": "https://maizelabs.com"
+    },
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://maizelabs.com/construction-budget-tracker-guide"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do you track a construction budget without spreadsheets?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use a dedicated project ledger where every material purchase, delivery, and labor payment is logged by quantity and unit rate as it happens. Keeping it in a mobile construction budget app lets you check running totals on site without waiting to update a laptop spreadsheet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why use Qty x Rate instead of entering a single total?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Logging quantity multiplied by unit rate (for example, 10 bags of cement x 1,250 = 12,500) makes price changes, supplier overcharges, and waste easy to spot later. It also creates clear PDF and CSV statements if you need to settle accounts with a contractor or partner."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should construction costs be kept separate from household budgets?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Mixing building materials and daily groceries hides the true cost of both. Putting the build inside its own Construction workspace keeps site expenses, vendor balances, and monthly home spending cleanly isolated."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use a construction budget app completely offline at the site?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Offline-first Android apps like myFin store entries directly on your device in SQLite, so you can log deliveries, labor wages, and cash payments even with weak or zero mobile signal, then export a PDF or CSV summary anytime."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="/" class="brand-link" id="header-brand">
+        <img src="/assets/myFinPlayicon.png" alt="myFin logo" class="brand-logo" width="34" height="34" />
+        <span class="brand-name">myFin</span>
+      </a>
+
+      <nav class="site-nav-links" aria-label="Primary navigation">
+        <a href="/#features" class="nav-link" id="nav-features">Features</a>
+        <a href="/myfin-faq" class="nav-link" id="nav-faq">FAQ</a>
+        <a href="/monthly-home-budget-guide" class="nav-link" id="nav-budget-guide">Budget Guide</a>
+        <a href="/privacy" class="nav-link" id="nav-privacy">Privacy</a>
+      </nav>
+
+      <div class="site-header-cta">
+        <a href="https://play.google.com/store/apps/details?id=com.maizelabs.myfin" target="_blank" rel="noopener" class="btn-primary" id="header-cta">
+          Get the app
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="breadcrumb">
+      <a href="/">&larr; Back to Maize Labs</a> &nbsp;/&nbsp; <a href="/myfin-faq">Guides &amp; FAQ</a>
+    </div>
+
+    <article class="article-card prose">
+      <span class="eyebrow">Construction Budget Guide</span>
+      <h1>How to Track a Construction Budget Offline (Materials, Labor &amp; Qty &times; Rate)</h1>
+      <p class="page-meta">Updated: December 25, 2026 &middot; 4 min read</p>
+
+      <p><strong>To keep a construction budget under control, separate your project from personal spending, break costs into clear categories like materials, labor, and transport, and log every purchase using Quantity &times; Rate as soon as it arrives on site.</strong> Small untracked cash payments—extra sand, nails, daily wages, or unloading fees—are the main reason home builds and renovations quietly go over budget.</p>
+
+      <h2>Why Paper Slips and Mixed Ledgers Fail on Site</h2>
+      <p>Most home builders and small contractors start with loose supplier bills or a general notebook. After a few weeks, three problems show up:</p>
+      <ul>
+        <li><strong>Lost quantities and unit prices:</strong> A note saying "paid 18,500" does not tell you how many bags, bricks, or feet of steel were delivered or whether the rate jumped since last week.</li>
+        <li><strong>Mixed household and project cash:</strong> When site purchases sit in the same list as groceries and bills, you can no longer see the true cost per phase or square foot.</li>
+        <li><strong>No signal at the plot:</strong> Cloud-only spreadsheets lag or fail to load when you are standing at a construction site with weak mobile data.</li>
+      </ul>
+
+      <h2>5 Steps to Set Up a Simple Construction Budget Tracker</h2>
+      <ol>
+        <li><strong>Create one dedicated project ledger.</strong> Give the build its own isolated workspace so every rupee, dollar, or riyal spent on the site stays separate from your household budget.</li>
+        <li><strong>Group expenses by material and phase.</strong> Keep categories simple so entries stay fast: <em>Foundation &amp; Excavation</em>, <em>Cement &amp; Sand</em>, <em>Steel &amp; Bricks</em>, <em>Mason &amp; Labor</em>, <em>Electrical &amp; Plumbing</em>, and <em>Transport &amp; Misc</em>.</li>
+        <li><strong>Always record Quantity &times; Rate.</strong> Enter the unit count, unit price, and supplier name for every delivery. Keeping exact rates lets you compare vendors and verify final contractor bills without guesswork.</li>
+        <li><strong>Track advances and pending balances separately.</strong> When you pay a mason, electrician, or material dealer in installments, record both the total agreed work and each payment made so disputes never happen at handover.</li>
+        <li><strong>Export a weekly PDF or CSV backup.</strong> Share a clean statement with family members, co-owners, or engineers at the end of every week, and keep a CSV copy if you ever want to open totals in Excel.</li>
+      </ol>
+
+      <div class="note-box">
+        <strong>Example Qty &times; Rate Site Entry:</strong> Instead of writing <code>Cement — 12,500</code>, log <code>Cement — 10 bags &times; 1,250 = 12,500</code> with a short note for the vendor or phase. That single line protects you if prices change mid-project.
+      </div>
+
+      <h2>Common Construction Budget Mistakes to Avoid</h2>
+      <ul>
+        <li><strong>Skipping contingency savings:</strong> Material rates fluctuate and small design changes always happen. Reserve a buffer of <strong>10–15%</strong> above your base estimate before starting work.</li>
+        <li><strong>Forgetting small logistics costs:</strong> Crane time, water tankers, unloading labor, and generator fuel add up fast across a multi-month build.</li>
+        <li><strong>Updating notes only once a month:</strong> By month-end, cash receipts fade or go missing. Logging on your phone in 10 seconds at the gate keeps every total accurate.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How do you track a construction budget without spreadsheets?</summary>
+          <p>Use a dedicated project ledger where every material purchase, delivery, and labor payment is logged by quantity and unit rate as it happens. Keeping it in a mobile construction budget app lets you check running totals on site without waiting to update a laptop spreadsheet.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Why use Qty &times; Rate instead of entering a single total?</summary>
+          <p>Logging quantity multiplied by unit rate (for example, 10 bags of cement &times; 1,250 = 12,500) makes price changes, supplier overcharges, and waste easy to spot later. It also creates clear PDF and CSV statements if you need to settle accounts with a contractor or partner.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Should construction costs be kept separate from household budgets?</summary>
+          <p>Yes. Mixing building materials and daily groceries hides the true cost of both. Putting the build inside its own Construction workspace keeps site expenses, vendor balances, and monthly home spending cleanly isolated.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I use a construction budget app completely offline at the site?</summary>
+          <p>Yes. Offline-first Android apps like myFin store entries directly on your device in SQLite, so you can log deliveries, labor wages, and cash payments even with weak or zero mobile signal, then export a PDF or CSV summary anytime.</p>
+        </details>
+      </div>
+    </article>
+
+    <section class="cta-banner">
+      <h2>Track your build offline with myFin</h2>
+      <p>Use the dedicated Construction workspace for Qty &times; Rate entries, material totals, and instant PDF &amp; CSV site reports—100% free and offline.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.maizelabs.myfin" target="_blank" rel="noopener" class="btn-light">
+        Download on Google Play
+      </a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div>&copy; 2026 Maize Labs</div>
+      <div class="footer-links">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/myfin-faq">FAQ</a>
+        <a href="/monthly-home-budget-guide">Budget Guide</a>
+        <span class="footer-contact">Contact: <a href="mailto:wazirlabs.dev@gmail.com">wazirlabs.dev@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
